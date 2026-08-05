@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 2 Monthsary ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:linear-gradient(135deg,#050816,#140c29,#2d0b45);
+overflow:hidden;
+font-family:Poppins,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+color:white;
+}
+
+.stars{
+position:absolute;
+width:100%;
+height:100%;
+overflow:hidden;
+}
+
+.star{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+border-radius:50%;
+animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+from{opacity:.2;}
+to{opacity:1;}
+}
+
+.container{
+position:relative;
+width:90%;
+max-width:900px;
+text-align:center;
+z-index:5;
+animation:fadeIn 2s;
+}
+
+.page{
+display:none;
+animation:page 1.8s ease;
+}
+
+.page.active{
+display:block;
+}
+
+@keyframes page{
+from{
+opacity:0;
+transform:translateY(80px) scale(.9);
+filter:blur(8px);
+}
+to{
+opacity:1;
+transform:translateY(0) scale(1);
+filter:blur(0);
+}
+}
+
+h1{
+font-size:55px;
+font-family:'Dancing Script',cursive;
+color:#ff7ec8;
+margin-bottom:25px;
+text-shadow:0 0 25px #ff4fa6;
+}
+
+p{
+font-size:20px;
+line-height:2;
+}
+
+button{
+margin-top:40px;
+padding:16px 45px;
+border:none;
+border-radius:50px;
+background:#ff4fa6;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.4s;
+box-shadow:0 0 20px #ff4fa6;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#ff8fd0;
+}
+
+.heart{
+position:absolute;
+color:#ff4fa6;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) scale(.4);
+opacity:0;
+}
+10%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) scale(1.8);
+opacity:0;
+}
+}
+
+.final{
+font-size:70px;
+font-family:'Dancing Script',cursive;
+color:#ffb3df;
+text-shadow:0 0 35px #ff69b4;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+50%{
+transform:scale(1.08);
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<div class="container">
+
+<div class="page active">
+
+<h1>Happy 2 Monthsary ❤️</h1>
+
+<p>
+
+Two months... 💕
+
+Sixty beautiful days.
+Countless smiles.
+Thousands of heartbeats.
+And one person who completely changed my world...
+
+Before meeting you,
+life simply existed.
+
+But after you arrived,
+every ordinary day became extraordinary,
+every sunrise felt warmer,
+every night became more peaceful,
+and every dream started to include you.
+
+You are not just someone I love.
+
+You are my safest place,
+my comfort after every hard day,
+my happiness without any reason,
+and my forever favorite person.
+
+Thank you for choosing me every single day.
+
+Thank you for loving me,
+understanding me,
+forgiving me,
+supporting me,
+and staying beside me.
+
+Every little memory with you has become one of my greatest treasures.
+
+I don't promise that life will always be perfect.
+
+There will be misunderstandings,
+silent nights,
+unexpected problems,
+and difficult moments.
+
+But one promise will never change—
+
+I will always choose YOU.
+
+Again.
+Again.
+And again.
+
+No matter how many months,
+how many years,
+or how many lifetimes pass.
+
+Because loving you has become my favorite habit.
+
+Happy 2 Monthsary, My Love.
+
+Let's continue writing our beautiful story together,
+page by page,
+chapter by chapter,
+until forever finally becomes our reality.
+
+I Love You More Than Yesterday,
+But Less Than Tomorrow. ❤️
+
+</p>
+
+<button onclick="nextPage()">Continue ➜</button>
+
+</div>
+
+<div class="page">
+
+<h1>Our Journey ✨</h1>
+
+<p>
+
+Every message.
+Every late-night call.
+Every laugh.
+Every tiny argument that made us stronger.
+Every "I miss you."
+Every "Take care."
+
+They all became pieces of the love story
+that only you and I can understand.
+
+Thank you for making these two months
+feel like the happiest chapter of my life.
+
+And this is only the beginning...
+
+</p>
+
+<button onclick="nextPage()">One More ➜</button>
+
+</div>
+
+<div class="page">
+
+<div class="final">
+
+❤️ Forever Starts With Us ❤️
+
+<br><br>
+
+Happy 2 Monthsary,
+My Soulmate.
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<150;i++){
+
+let star=document.createElement("div");
+
+star.className="star";
+
+star.style.left=Math.random()*100+"%";
+
+star.style.top=Math.random()*100+"%";
+
+star.style.animationDelay=Math.random()*2+"s";
+
+document.getElementById("stars").appendChild(star);
+
+}
+
+function heart(){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="❤";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(20+Math.random()*35)+"px";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},8000);
+
+}
+
+setInterval(heart,250);
+
+let pages=document.querySelectorAll(".page");
+
+let current=0;
+
+function nextPage(){
+
+pages[current].classList.remove("active");
+
+current++;
+
+if(current>=pages.length){
+
+current=pages.length-1;
+
+}
+
+pages[current].classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
